@@ -1,10 +1,3 @@
-Este repositorio ha sido creado para la realización de la Práctica 1 de la asignatura "Tipología y ciclo de vida de los datos" del Master Data Science de la UOC.
-
-Los participantes en este proyecto han sido:
-
-* Endika Momoitio Tomé
-* Sergio Postigo Collado
-
 Los ficheros de los que se compone el proyecto son:
 
 **config.properties** - Archivo de configuración donde aparece la URL a la que se realizará scraping
